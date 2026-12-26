@@ -1,15 +1,135 @@
-# 💫 About Me:
-<br>Hi! I'm Marwan, a Full-Stack Developer with a passion for building modern, scalable, and user-friendly web applications. I enjoy turning ideas into real products, designing dashboards, and creating clean, reusable UI components.<br><br>💻 Full-Stack Web Developer (Node.js, Express, React, PostgreSQL, MongoDB, Prisma, Docker)<br><br>🎨 Frontend Developer experienced with React, Next.js, TailwindCSS<br><br>📊 Skilled in dashboard design, data visualization, and building management systems<br><br>🏢 I manage operations for 40–50 institutions and develop tools to automate workflows<br><br>🧩 Strong believer in clean code, reusable components, and scalable architectures<br><br>🌱 Always exploring new technologies and improving my development workflow
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Marwan%20Fahmy&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20Backend%20%26%20Multi-Tenant%20SaaS&descSize=17&descAlignY=58" alt="Marwan Fahmy" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/marwan.mohamed.fahmy.2025/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/maro_fahmy7772/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-fahmy-085093238/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:marwanmohamedfahmy1@gmail.com) 
+<a href="https://www.linkedin.com/in/marwan-fahmy-085093238/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:marwanmohamedfahmy1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://systego.net"><img src="https://img.shields.io/badge/Live%20Product-Systego-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Systego"/></a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=plastic&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=plastic&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=plastic&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=plastic&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=plastic&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=plastic&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=plastic&logo=yarn&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=plastic&logo=webpack&logoColor=black) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=plastic&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Maro7772&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### 👋 About
+
+I'm a **full-stack engineer** who builds **production SaaS platforms**: multi-tenant backends, ERP/POS systems, LMS platforms and the admin dashboards around them. I take products from the database schema to deployment on a live server, and I document them well enough for other teams to build on.
+
+- 🏗️ **Designs multi-tenant architectures**: separate databases per tenant, tenants resolved from wildcard subdomains, and super-admin control planes that set up new customers automatically
+- ⚙️ **Ships big, well-organised APIs**: Systego's backend has **568 endpoints**, **98 data models** and an **80-module role-based permission system**
+- 🔁 **Builds reliable background work**: BullMQ + Redis queues, cron jobs, webhooks, real-time updates with Socket.IO, and offline sync for cashier devices
+- 🚀 **Owns deployment end to end**: Linux, Nginx + SSL, PM2, Plesk, Docker, Vercel and Neon
+- 🏢 Runs software and operations for **40–50 educational institutions**, and builds the tools that automate their workflows
+
+---
+
+### 🧩 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧾 [Systego](https://github.com/Maro7772/systego-back): ERP + POS + E-commerce
+Multi-tenant, multi-warehouse ERP with **offline sync for point-of-sale devices**, installments, webhooks and payment gateways.
+`568 endpoints` · `98 models` · `80-module permissions`
+<br/>
+<sub>TypeScript · Express 5 · MongoDB · Socket.IO · Firebase · node-cron</sub>
+<br/>🔗 [systego.net](https://systego.net)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚽ [Sportigo](https://github.com/Maro7772/Sportigo): Multi-Tenant Scouting Platform
+Each club is a tenant with **its own database**, chosen from a wildcard subdomain (`club.domain.com`). Includes a super-admin API, per-tenant login tokens with roles (`admin` / `coach` / `viewer`), and OpenAPI specs.
+<br/>
+<sub>TypeScript · Express 5 · MongoDB · Zod · mongodb-memory-server</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📐 [Math House](https://github.com/Maro7772/mathHouse_back): LMS Backend
+Learning platform for admins, teachers, parents and students. Includes **AI question generation on a BullMQ queue** (with retries and back-off), **OCR question import**, exams, scheduling, payments and fine-grained permissions across 50+ relational tables.
+<br/>
+<sub>TypeScript · Drizzle ORM · MySQL · BullMQ · Redis · Tesseract.js · OpenTelemetry</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🌐 [Wegz](https://github.com/Maro7772/wegz-super-backend): Website-as-a-Service Control Plane
+Central super-admin backend that **creates client sites and databases on Plesk automatically**. Also covers sales, payments, financial reports, a permission matrix and an audit log.
+<br/>
+<sub>TypeScript · Express · MongoDB · Plesk API · OpenAPI · tsup</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📖 [Warattil](https://github.com/Maro7772/quran-platform): Quran Learning Platform
+Full-stack platform with live classes, smart attendance and a **protected video library**.
+<br/>
+<sub>React 19 · TanStack Router/Query · Zustand · Prisma · PostgreSQL (Neon) · Cloudinary</sub>
+<br/>🔗 [Live](https://quran-platform-api.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛒 [Northwind Store](https://github.com/Maro7772/Northwind-Store): E-commerce
+Store that takes payments through **Polar checkout**, keeps users in sync with **verified Clerk and Polar webhooks**, and has customer/support/admin roles, Stream Chat support and Sentry monitoring. Built as a **multi-stage Docker** image.
+<br/>
+<sub>TypeScript · Drizzle · PostgreSQL · Clerk · Polar · Sentry · Docker</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Quick-AI](https://github.com/Maro7772/Quick-AI) | AI SaaS: article/title generation, image generation, background & object removal, résumé review | React · Express · OpenAI · Clerk · Neon · Cloudinary |
+| [PINGUP](https://github.com/Maro7772/PINGUP) | Social network: posts, stories, connections, real-time messaging, background jobs | React · Redux Toolkit · Express · MongoDB · Inngest · ImageKit |
+| [Student Complaints API](https://github.com/Maro7772/Back-end-Mega-project-Student-Complaints-) | Secure auth (access + refresh tokens in HttpOnly cookies, password reset by email), rate limiting | TypeScript · Express 5 · MongoDB · Yup |
+| [SPYLT, GSAP Animation](https://github.com/Maro7772/Awwwards-SPYLT-GSAP-Animation) | Awwwards-style animated landing page that scrolls through scenes | React · GSAP · Tailwind |
+| [EventX](https://github.com/Maro7772/EventX-FrontEnd) | Event management & ticketing | MERN |
+
+</details>
+
+---
+
+### 🛠️ Tech stack
+
+**Backend:** Node.js, Express, TypeScript, REST, OpenAPI, Socket.IO, BullMQ, JWT/OAuth, Zod/Joi
+<br/>
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis · Prisma, Drizzle, Mongoose
+<br/>
+**Frontend:** React, Next.js, TanStack Query/Router, Redux Toolkit, Zustand, Tailwind CSS, GSAP
+<br/>
+**DevOps & Cloud:** Docker, Nginx, Linux, PM2, Plesk, Vercel, Neon, Cloudinary, Sentry, Firebase
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,react,nextjs,tailwind,postgres,mysql,mongodb,redis,prisma,docker,nginx,linux,vercel,firebase,git&perline=9" alt="Tech stack"/>
+</p>
+
+---
+
+### 📈 GitHub activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Maro7772&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&bg_color=0d1117" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maro7772&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0d1117" alt="Top languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Maro7772&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak"/>
+</div>
+
+---
+
+<div align="center">
+
+**Open to backend / full-stack roles and freelance SaaS work.**
+Let's build something reliable → [LinkedIn](https://www.linkedin.com/in/marwan-fahmy-085093238/) · [Email](mailto:marwanmohamedfahmy1@gmail.com)
+
+</div>
