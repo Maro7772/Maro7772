@@ -119,8 +119,8 @@ Store that takes payments through **Polar checkout**, keeps users in sync with *
 ### 📈 GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Maro7772&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&bg_color=0d1117" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maro7772&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0d1117" alt="Top languages"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Maro7772&theme=tokyonight" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Maro7772&theme=tokyonight" alt="Most-committed languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=Maro7772&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak"/>
 </div>
