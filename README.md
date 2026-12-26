@@ -11,6 +11,8 @@
 
 ### 👋 About
 
+<img align="right" width="300" src="assets/portrait.svg" alt="Marwan Fahmy, portrait drawn with code"/>
+
 I'm a **full-stack engineer** who builds **production SaaS platforms**: multi-tenant backends, ERP/POS systems, LMS platforms and the admin dashboards around them. I take products from the database schema to deployment on a live server, and I document them well enough for other teams to build on.
 
 - 🏗️ **Designs multi-tenant architectures**: separate databases per tenant, tenants resolved from wildcard subdomains, and super-admin control planes that set up new customers automatically
