@@ -4,7 +4,6 @@
 
 <a href="https://www.linkedin.com/in/marwan-fahmy-085093238/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:marwanmohamedfahmy1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://systego.net"><img src="https://img.shields.io/badge/Live%20Product-Systego-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Systego"/></a>
 
 </div>
 
@@ -33,7 +32,6 @@ Multi-tenant, multi-warehouse ERP with **offline sync for point-of-sale devices*
 `568 endpoints` · `98 models` · `80-module permissions`
 <br/>
 <sub>TypeScript · Express 5 · MongoDB · Socket.IO · Firebase · node-cron</sub>
-<br/>🔗 [systego.net](https://systego.net)
 
 </td>
 <td width="50%" valign="top">
