@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Marwan%20Fahmy&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full-Stack%20Engineer%20%7C%20Backend%20and%20Multi-Tenant%20SaaS&descSize=17&descAlignY=58" alt="Marwan Fahmy" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Marwan%20Fahmy&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Software%20Engineer%20%7C%20Backend%20and%20Multi-Tenant%20SaaS&descSize=17&descAlignY=58" alt="Marwan Fahmy" width="100%"/>
 
 <a href="https://www.linkedin.com/in/marwan-fahmy-085093238/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:marwanmohamedfahmy1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -13,7 +13,7 @@
 
 <img align="right" width="300" src="assets/portrait.svg" alt="Marwan Fahmy, portrait drawn with code"/>
 
-I'm a **full-stack engineer** who builds **production SaaS platforms**: multi-tenant backends, ERP/POS systems, LMS platforms and the admin dashboards around them. I take products from the database schema to deployment on a live server, and I document them well enough for other teams to build on.
+I'm a **software engineer** who builds **production SaaS platforms**: multi-tenant backends, ERP/POS systems, LMS platforms and the admin dashboards around them. I take products from the database schema to deployment on a live server, and I document them well enough for other teams to build on.
 
 - 🏗️ **Designs multi-tenant architectures**: separate databases per tenant, tenants resolved from wildcard subdomains, and super-admin control planes that set up new customers automatically
 - ⚙️ **Ships big, well-organised APIs**: Systego's backend has **568 endpoints**, **98 data models** and an **80-module role-based permission system**
@@ -129,7 +129,7 @@ Store that takes payments through **Polar checkout**, keeps users in sync with *
 
 <div align="center">
 
-**Open to backend / full-stack roles and freelance SaaS work.**
+**Open to software engineering roles and freelance SaaS work.**
 Let's build something reliable → [LinkedIn](https://www.linkedin.com/in/marwan-fahmy-085093238/) · [Email](mailto:marwanmohamedfahmy1@gmail.com)
 
 </div>
